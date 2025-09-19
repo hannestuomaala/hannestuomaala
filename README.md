@@ -1,4 +1,6 @@
-## Hi there 👋
+Hi there 👋
+
+I'm a student in LAB University of Applied sciences. I'm beginner in coding, but i'm eager to learn more! Here is mostly my school projects :).
 
 <!--
 **hannestuomaala/hannestuomaala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
